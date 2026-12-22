@@ -9,8 +9,6 @@ image-to-image inpainting, and an interactive Streamlit interface.
 
 ![Demo — generate, then inpaint a broken satellite](assets/demo.gif)
 
-🎬 **Full demo video (1:52):** [`assets/video_demo_aplikasi_BFGAI.mp4`](assets/video_demo_aplikasi_BFGAI.mp4)
-
 ## What it does
 
 ### 1. Text-to-Image
@@ -51,8 +49,7 @@ image-to-image inpainting, and an interactive Streamlit interface.
 │   ├── app.py        # Streamlit interface (Generate + Edit tabs)
 │   └── logic.py      # generation / inpainting logic
 ├── assets/
-│   ├── demo.gif                          # looping demo shown above
-│   └── video_demo_aplikasi_BFGAI.mp4     # full demo video
+│   └── demo.gif                          # looping demo shown above
 └── requirements.txt
 ```
 
