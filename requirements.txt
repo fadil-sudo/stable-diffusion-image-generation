@@ -1,0 +1,12 @@
+diffusers
+transformers
+accelerate
+safetensors
+sentencepiece
+torch
+numpy
+Pillow
+matplotlib
+streamlit
+streamlit-drawable-canvas
+pyngrok
